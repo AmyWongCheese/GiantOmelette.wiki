@@ -1,2 +1,1 @@
-BBQ Sauce Omelette
-Bacon Omelette
+All Omelette recipes:
